@@ -1,0 +1,19 @@
+video,fecha,partido,pick,mercado,prob_modelo,cuota_referencia,resultado,mercado_oculto,cuota_estado
+1,2026-11-26,Olympiakos-Milan,Más de 1.5 goles,goles,0.78,,GANADO,SI,"sin cuota registrada, no verificable"
+1,2026-11-26,Olympiakos-Milan,Milan o empate,doble oportunidad,0.65,,GANADO,NO,"sin cuota registrada, no verificable"
+1,2026-11-26,Olympiakos-Milan,Ambos marcan,ambos marcan,0.56,,GANADO,SI,"sin cuota registrada, no verificable"
+1,2026-11-26,Plzen-Benfica,Benfica o empate,doble oportunidad,0.73,,PERDIDO,NO,"sin cuota registrada, no verificable"
+1,2026-11-26,Plzen-Benfica,Más de 2.5 goles,goles,0.66,,GANADO,SI,"sin cuota registrada, no verificable"
+1,2026-11-26,Plzen-Benfica,Ambos marcan,ambos marcan,0.64,,PERDIDO,SI,"sin cuota registrada, no verificable"
+1,2026-11-26,Brighton-Craiova,Brighton o empate,doble oportunidad,0.77,,GANADO,NO,"sin cuota registrada, no verificable"
+1,2026-11-26,Brighton-Craiova,Más de 2.5 goles,goles,0.56,,GANADO,SI,"sin cuota registrada, no verificable"
+1,2026-11-26,Brighton-Craiova,Ambos marcan,ambos marcan,0.55,,PERDIDO,SI,"sin cuota registrada, no verificable"
+2,2026-11-29,Feyenoord-Ajax,Ajax o empate,doble oportunidad,0.70,1.70,GANADO,NO,cuota registrada
+2,2026-11-29,Feyenoord-Ajax,Más de 4.5 corners Feyenoord,corners,0.80,1.44,GANADO,SI,cuota registrada
+2,2026-11-29,Feyenoord-Ajax,Nacho Ferri 1+ tiro al arco,jugador,0.65,1.26,GANADO,NO,cuota registrada
+2,2026-11-29,Dortmund-Leverkusen,Dortmund o empate,doble oportunidad,0.76,1.40,PERDIDO,NO,cuota registrada
+2,2026-11-29,Dortmund-Leverkusen,Más de 8.5 corners,corners,0.69,1.52,PERDIDO,SI,cuota registrada
+2,2026-11-29,Dortmund-Leverkusen,Schick 1+ tiro al arco,jugador,0.64,1.35,GANADO,NO,cuota registrada
+2,2026-11-29,Porto-Sporting,Sporting o empate,doble oportunidad,0.63,1.90,PERDIDO,NO,cuota registrada
+2,2026-11-29,Porto-Sporting,Más de 7.5 corners,corners,0.70,1.47,PERDIDO,SI,cuota registrada
+2,2026-11-29,Porto-Sporting,Luis Suárez 1+ tiro al arco,jugador,0.53,1.29,PERDIDO,NO,cuota registrada
