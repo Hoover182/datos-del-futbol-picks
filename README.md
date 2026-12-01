@@ -33,6 +33,6 @@ betano.co. **Verificá la cuota antes de apostar.**
 
 ## Cómo comprobarlo
 `python verificar.py` recalcula la cadena de hashes. Si alguien cambia o borra
-una fila anterior, falla. El último hash de cada día se publica también en
+una fila anterior, falla. Desde que empiece el reto, el último hash de cada día se publicará también en
 Telegram: así se nota también si faltan las últimas filas, cosa que la cadena
 sola no detecta.
