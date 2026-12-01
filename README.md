@@ -27,7 +27,7 @@ betano.co. **Verificá la cuota antes de apostar.**
 18 picks, 10 ganados. Van aparte y completos, y **no cuentan para el reto**:
 - 9 eran de mercados que el modelo no validó (goles, ambos marcan y corners) y
   que el reto no incluye: `mercado_oculto = SI`.
-- 9 (los del video 1) figuran como **"sin cuota registrada, no verificable"** y
+- Los 9 picks del 26/11 figuran como **"sin cuota registrada, no verificable"** y
   quedan fuera de cualquier cálculo de rentabilidad.
 - No se anotaron en este repositorio antes de los partidos.
 
